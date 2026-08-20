@@ -54989,7 +54989,7 @@
    "name": "@shaoshi/dshscan",
    "url": "https://github.com/shaoshi20/dshscan",
    "pkg": "@shaoshi/dshscan",
-   "ver": "0.4.0",
+   "ver": "0.4.1",
    "npm": true,
    "test": "pending",
    "desc": "Security scanner for DSH plugins: static and semantic passes over plugin source, DSH-specific attack-surface rules, npm audit, batch scanning, and an HTML report with per-finding severity and evidence.",
@@ -55006,13 +55006,13 @@
    "slug": "shaoshi-dshscan",
    "platform": "any",
    "webonly": false,
-   "note": "Updated to npm @shaoshi/dshscan@0.4.0; previous 0.3.3 was headless L3 verified on 2026-08-20. Re-verification for 0.4.0 pending.",
+   "note": "Updated to npm @shaoshi/dshscan@0.4.1; previous 0.3.3 was headless L3 verified on 2026-08-20. Re-verification for 0.4.1 pending.",
    "bareNpm": "other",
    "contributors": 0,
    "depCount": 3,
    "depsOfficial": 1,
    "repoOwner": "shaoshi20",
-   "_enriched": "2026-08-20|0.4.0"
+   "_enriched": "2026-08-20|0.4.1"
   }
  ],
  "Productivity": [
